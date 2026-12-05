@@ -1,0 +1,15 @@
+{
+ "kind": "casualty",
+ "property_use": "personal",
+ "federally_declared_disaster": false,
+ "taxpayer_type": "individual",
+ "tax_year_end_month_day": "12-31",
+ "event_date": "2026-01-10",
+ "adjusted_basis": "100000.00",
+ "payments": [{"date": "2026-02-01", "amount": "170000.00", "paid_to": "owner", "category": "award"}],
+ "expenses": "0.00",
+ "special_assessment_retained": "0.00",
+ "excluded_121_gain": "0.00",
+ "other_realized_gains_this_year": ["45000.00"],
+ "replacements": [{"id": "R1", "acquired_on": "2026-06-01", "cost": "170000.00", "from_related_person": true}]
+}
