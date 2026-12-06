@@ -1,0 +1,16 @@
+{
+ "kind": "casualty",
+ "property_use": "personal",
+ "federally_declared_disaster": false,
+ "taxpayer_type": "individual",
+ "tax_year_end_month_day": "12-31",
+ "event_date": "2025-11-01",
+ "adjusted_basis": "180000.00",
+ "payments": [{"date": "2025-11-20", "amount": "120000.00", "paid_to": "owner", "category": "award"}, {"date": "2026-01-15", "amount": "50000.00", "paid_to": "owner", "category": "award"}, {"date": "2026-03-02", "amount": "40000.00", "paid_to": "owner", "category": "award"}],
+ "expenses": "0.00",
+ "special_assessment_retained": "0.00",
+ "excluded_121_gain": "0.00",
+ "other_realized_gains_this_year": [],
+ "replacements": [{"id": "R1", "acquired_on": "2026-09-01", "cost": "210000.00", "from_related_person": false}],
+ "stated": {"deadline": "2027-12-31"}
+}
